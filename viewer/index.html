@@ -1,0 +1,8 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#20241f"><title>NAR Studio</title><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="stylesheet" href="style.css?v=3"></head>
+<body><header><span class="logo" aria-hidden="true">◉</span><strong>NAR Studio</strong><span class="brand">Lumia archive viewer</span><label class="open">Open capture<input id="file" type="file" accept=".nar,.zip"></label></header>
+<main><section id="welcome"><div class="film" aria-hidden="true"><i></i><i></i><i></i></div><h1>Open a capture.</h1><p>Drop a Nokia <b>.nar</b> file here to open it.</p><button id="choose">Choose a file ↗</button><small>Photos stay on this device.</small></section>
+<section id="editor" hidden><div class="title"><div><small id="mode"></small><h1 id="name"></h1></div><a id="save">Save photo ↓</a></div>
+<div id="stage"><div id="mount"><canvas id="photo" aria-label="Capture preview"></canvas><i id="target" hidden></i></div></div>
+<div class="toolbar"><span id="hint"></span></div><div id="controls"></div>
+<div id="brush" hidden></div></section><p role="status" id="status"></p></main><script type="module" src="app.js?v=3"></script></body></html>

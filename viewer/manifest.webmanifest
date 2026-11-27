@@ -1,0 +1,32 @@
+{
+  "id": "./",
+  "name": "NAR Studio · Lumia archive viewer",
+  "short_name": "NAR Studio",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3f2eb",
+  "theme_color": "#20241f",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "file_handlers": [
+    {
+      "action": "./",
+      "accept": {
+        "application/octet-stream": [
+          ".nar"
+        ]
+      }
+    }
+  ]
+}
